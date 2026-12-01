@@ -69,12 +69,9 @@
       "password",
       "plain-text",
       "radio-group",
-      "rating",
       "telephone-input",
       "text-input",
-      "tnc",
-      "wizard",
-      "range"
+      "wizard"
     ]
 >>>>>>> 4bc27f2 (Initial commit)
   }
