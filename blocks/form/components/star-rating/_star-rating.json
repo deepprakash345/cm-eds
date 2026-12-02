@@ -1,0 +1,74 @@
+{
+  "definitions": [
+    {
+      "title": "Star Rating",
+      "id": "star-rating",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/fd/components/form/numberinput/v1/numberinput",
+            "template": {
+              "jcr:title": "Star Rating",
+              "fieldType": "number-input",
+              "fd:viewType": "star-rating"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "star-rating",
+      "fields": [
+        {
+          "component": "tab",
+          "label": "Basic",
+          "name": "basic"
+        },
+        {
+          "...": "../../models/form-common/_basic-input-placeholder-fields.json#/fields"
+        },
+        {
+          "component": "number",
+          "name": "default",
+          "label": "Default Value",
+          "valueType": "number",
+          "description": "Initial rating shown when the form loads. Supports half values, e.g. 4.5."
+        },
+        {
+          "component": "number",
+          "name": "numberOfStars",
+          "label": "Number of stars",
+          "valueType": "number",
+          "description": "How many stars to display. Defaults to 5."
+        },
+        {
+          "component": "boolean",
+          "name": "allowHalf",
+          "label": "Allow half-star selection",
+          "valueType": "boolean",
+          "description": "When enabled, clicking the left side of a star selects a half value (e.g. 4.5). When disabled, only whole-star values can be selected. Half values are always displayed."
+        },
+        {
+          "component": "boolean",
+          "name": "showValueBadge",
+          "label": "Show value badge",
+          "valueType": "boolean",
+          "description": "Show the \"<value> out of <max>\" pill below the stars."
+        },
+        {
+          "component": "tab",
+          "label": "Validation",
+          "name": "validation"
+        },
+        {
+          "...": "../../models/form-common/_number-validation-fields.json#/fields"
+        },
+        {
+          "...": "../../models/form-common/_help-container.json#/fields"
+        }
+      ]
+    }
+  ]
+}

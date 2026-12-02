@@ -1,0 +1,77 @@
+/* Star Rating custom component.
+   Base field type is number-input, so the field wrapper carries the
+   .number-wrapper class. decorate() adds the .star-rating class to the wrapper
+   and builds the .star-rating-widget markup, so all selectors are scoped to
+   classes decorate() controls. */
+
+:root {
+  --star-rating-gold: #e8b84b;
+  --star-rating-empty: #e2e2e2;
+  --star-rating-size: 2.25rem;
+  --star-rating-gap: 0.4rem;
+  --star-rating-shape: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l2.95 5.98 6.6.96-4.77 4.65 1.12 6.57L12 17.98 6.1 20.16l1.12-6.57L2.45 8.94l6.6-.96z"/></svg>');
+}
+
+/* Hide the underlying numeric input but keep it in the DOM for the model. */
+.form .star-rating .star-rating-input {
+  display: none;
+}
+
+.form .star-rating .star-rating-widget {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.form .star-rating .star-rating-stars {
+  display: inline-flex;
+  gap: var(--star-rating-gap);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.form .star-rating .star-rating-stars:focus {
+  outline: 2px solid var(--star-rating-gold);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.form .star-rating .star-rating-star {
+  position: relative;
+  display: inline-block;
+  width: var(--star-rating-size);
+  height: var(--star-rating-size);
+
+  /* Empty (background) star. */
+  background-color: var(--star-rating-empty);
+  mask: var(--star-rating-shape) no-repeat center / contain;
+}
+
+/* Gold fill overlay, clipped to the current fraction via width. */
+.form .star-rating .star-rating-star-fill {
+  position: absolute;
+  inset: 0;
+  width: 0;
+  overflow: hidden;
+  background-color: var(--star-rating-gold);
+  mask: var(--star-rating-shape) no-repeat left center / var(--star-rating-size) var(--star-rating-size);
+}
+
+.form .star-rating .star-rating-badge {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.85rem;
+  color: #4a4a4a;
+  background-color: #f1f1f4;
+  border-radius: 6px;
+}
+
+/* Validation error presentation. */
+.form .star-rating.field-invalid .star-rating-star {
+  background-color: #f3c9c0;
+}
+
+.form .star-rating.field-invalid .star-rating-badge {
+  color: var(--form-error-color, #d7373f);
+}

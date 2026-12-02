@@ -561,6 +561,22 @@
           }
         },
         {
+          "title": "Star Rating",
+          "id": "star-rating",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/fd/components/form/numberinput/v1/numberinput",
+                "template": {
+                  "jcr:title": "Star Rating",
+                  "fieldType": "number-input",
+                  "fd:viewType": "star-rating"
+                }
+              }
+            }
+          }
+        },
+        {
           "title": "Fragment",
           "id": "fragment",
           "plugins": {
