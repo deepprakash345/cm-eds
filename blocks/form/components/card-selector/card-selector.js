@@ -3,13 +3,11 @@ import { subscribe } from '../../rules/index.js';
 const DEFAULT_API = 'https://simple-mock-api.crispr-esr.workers.dev/securbank/creditcards.json';
 const DEFAULT_CATEGORY = 'business';
 
-function resolveImage(image, apiUrl) {
+function resolveImage(image) {
   if (!image || typeof image !== 'string') return null;
-  try {
-    return new URL(image, apiUrl).href;
-  } catch (e) {
-    return null;
-  }
+  // Use the image path exactly as returned by the API (relative paths stay
+  // relative and resolve against the current site).
+  return image.trim() || null;
 }
 
 function buildApiUrl(apiUrl, category) {
@@ -29,7 +27,7 @@ function sameCard(a, b) {
   return x === y;
 }
 
-function createTile(card, apiUrl, index) {
+function createTile(card, index) {
   const tile = document.createElement('div');
   tile.className = 'card-selector-tile';
   tile.setAttribute('role', 'radio');
@@ -56,7 +54,7 @@ function createTile(card, apiUrl, index) {
   header.append(text, indicator);
   tile.append(header);
 
-  const src = resolveImage(card.image, apiUrl);
+  const src = resolveImage(card.image);
   if (src) {
     const img = document.createElement('img');
     img.className = 'card-selector-image';
@@ -197,7 +195,7 @@ export default function decorate(fieldDiv, fieldJson, container, formId) {
       const data = Array.isArray(json?.data) ? json.data.filter(isValidCard) : [];
       if (!data.length) throw new Error('no cards');
       cards = data;
-      grid.replaceChildren(...cards.map((c, i) => createTile(c, apiUrl, i)));
+      grid.replaceChildren(...cards.map((c, i) => createTile(c, i)));
       status.textContent = '';
       syncSelection(model?.value);
     } catch (err) {

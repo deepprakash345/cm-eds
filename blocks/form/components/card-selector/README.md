@@ -6,7 +6,7 @@ Renders API-driven, rich, single-select card tiles (title, description, card ima
 
 Add **Card Selector** to a panel. On load it calls `GET <cardsApiUrl>?category=<category>`, where `category` comes from the page URL query parameter `category`, falling back to **Default category**.
 
-The API must return `{ "data": [ { "title", "desc", "image", "features": [], "annual-fee", "card-limit" } ], "total": n }`. Relative `image` paths are resolved against the API URL; a card without `image` is rendered without artwork.
+The API must return `{ "data": [ { "title", "desc", "image", "features": [], "annual-fee", "card-limit" } ], "total": n }`. The `image` path is used exactly as returned (relative paths such as `./media_xxx.png` stay relative and resolve against the current site); a card without `image` is rendered without artwork.
 
 ## Authoring Properties
 
