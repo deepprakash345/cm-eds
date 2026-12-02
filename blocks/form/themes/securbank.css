@@ -1,0 +1,275 @@
+/*
+ * SecurBank form theme.
+ * Opt-in per form: set the form property "Form Specific styles path" to
+ * /blocks/form/themes/securbank.css. Selectors carry one extra class/element over
+ * form.css and wizard.css so the theme wins regardless of load order.
+ */
+main .form-container:has(form .wizard) {
+    --form-background-color: #fff;
+}
+
+main .form form {
+    --sb-teal: #3f8f80;
+    --sb-teal-dark: #244f4a;
+    --sb-teal-dark-hover: #1b3d39;
+    --sb-heading: #111827;
+    --sb-label: #374151;
+    --sb-muted: #6b7280;
+    --sb-step-muted: #9ca3af;
+    --sb-border: #d1d5db;
+    --sb-divider: #e5e7eb;
+    --sb-required: #dc2626;
+    --sb-radius: 8px;
+
+    font-family: inherit;
+    background: #fff;
+}
+
+/* ---------- Wizard shell ---------- */
+main .form form fieldset.panel-wrapper.wizard {
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px 32px 40px;
+    gap: 0;
+}
+
+main .form form fieldset.wizard > ul.wizard-menu-items {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0 0 24px;
+    padding: 0 0 20px;
+    border-bottom: 1px solid var(--sb-divider);
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--sb-step-muted);
+}
+
+main .form form fieldset.wizard > ul.wizard-menu-items > li.wizard-menu-item {
+    display: flex;
+    align-items: center;
+    color: var(--sb-step-muted);
+}
+
+main .form form fieldset.wizard > ul.wizard-menu-items > li.wizard-menu-item::before {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin-right: 18px;
+    border: 2px solid var(--sb-teal);
+    border-radius: 50%;
+    background: #fff;
+    color: var(--sb-teal);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1;
+}
+
+main .form form fieldset.wizard > ul.wizard-menu-items > li.wizard-menu-item:not(:last-child)::after {
+    content: '';
+    display: inline-block;
+    width: 24px;
+    height: 2px;
+    margin-left: 8px;
+    background: var(--sb-divider);
+}
+
+main .form form fieldset.wizard > ul.wizard-menu-items > li.wizard-menu-active-item {
+    color: var(--sb-teal);
+}
+
+main .form form fieldset.wizard > ul.wizard-menu-items > li.wizard-menu-active-item::before {
+    background: var(--sb-teal);
+    border-color: var(--sb-teal);
+    color: #fff;
+}
+
+/* Step panels */
+main .form form fieldset.wizard > fieldset.panel-wrapper {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 0 16px;
+    padding: 0;
+}
+
+main .form form fieldset.wizard > fieldset.panel-wrapper:not(.current-wizard-step) {
+    display: none;
+}
+
+/* Step headings (plain-text rich text) */
+main .form form fieldset.wizard .plain-text-wrapper {
+    grid-column: span 12;
+    margin: 0 0 16px;
+}
+
+main .form form fieldset.wizard .plain-text-wrapper h2 {
+    margin: 0 0 12px;
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--sb-heading);
+}
+
+main .form form fieldset.wizard .plain-text-wrapper p {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--sb-muted);
+}
+
+main .form form fieldset.wizard .plain-text-wrapper.field-card-heading h2 {
+    color: var(--sb-teal);
+    font-weight: 600;
+}
+
+/* ---------- Fields ---------- */
+main .form form fieldset.wizard .field-wrapper > label,
+main .form form fieldset.wizard .field-wrapper > label.field-label {
+    display: block;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--sb-label);
+}
+
+main .form form fieldset.wizard .field-wrapper[data-required="true"] > label::after {
+    content: '*';
+    color: var(--sb-required);
+    padding-inline-start: 6px;
+}
+
+main .form form fieldset.wizard .field-wrapper input:not([type='checkbox'], [type='radio']),
+main .form form fieldset.wizard .field-wrapper select,
+main .form form fieldset.wizard .field-wrapper textarea {
+    height: 44px;
+    margin: 8px 0 14px;
+    padding: 0 12px;
+    border: 1px solid var(--sb-border);
+    border-radius: var(--sb-radius);
+    background-color: #fff;
+    color: var(--sb-heading);
+    font-size: 1rem;
+}
+
+main .form form fieldset.wizard .field-wrapper select {
+    appearance: none;
+    padding-right: 44px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111827' stroke-width='1.6'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    background-size: 18px;
+}
+
+main .form form fieldset.wizard .field-wrapper input::placeholder {
+    color: var(--sb-muted);
+}
+
+main .form form fieldset.wizard .field-wrapper input:hover,
+main .form form fieldset.wizard .field-wrapper select:hover {
+    border-color: #9ca3af;
+}
+
+main .form form fieldset.wizard .field-wrapper input:focus,
+main .form form fieldset.wizard .field-wrapper select:focus {
+    outline: none;
+    border-color: var(--sb-teal);
+    box-shadow: 0 0 0 3px rgb(63 143 128 / 18%);
+}
+
+main .form form fieldset.wizard .field-wrapper.field-invalid input,
+main .form form fieldset.wizard .field-wrapper.field-invalid select {
+    border-color: var(--sb-required);
+}
+
+main .form form fieldset.wizard .field-wrapper.field-invalid .field-description {
+    margin-top: -8px;
+    color: var(--sb-required);
+    font-weight: 500;
+}
+
+/* ---------- Buttons ---------- */
+main .form form fieldset.wizard > .wizard-button-wrapper {
+    justify-content: flex-end;
+    margin: 12px 0 0;
+    padding-top: 40px;
+    border-top: 1px solid var(--sb-divider);
+}
+
+main .form form fieldset.wizard > .wizard-button-wrapper .wizard-button-prev {
+    display: none;
+}
+
+main .form form fieldset.wizard .wizard-button-wrapper button.button,
+main .form form fieldset.wizard .submit-wrapper button.button {
+    min-width: 142px;
+    height: 48px;
+    padding: 0 28px;
+    border: 0;
+    border-radius: var(--sb-radius);
+    background: var(--sb-teal-dark);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+main .form form fieldset.wizard .wizard-button-wrapper button.button:hover,
+main .form form fieldset.wizard .submit-wrapper button.button:hover {
+    background: var(--sb-teal-dark-hover);
+}
+
+main .form form fieldset.wizard .wizard-button-wrapper button.button:focus-visible,
+main .form form fieldset.wizard .submit-wrapper button.button:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 2px;
+}
+
+main .form form fieldset.wizard .submit-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    grid-column: span 12;
+    margin-top: 12px;
+    padding-top: 24px;
+    border-top: 1px solid var(--sb-divider);
+}
+
+main .form form fieldset.wizard .submit-wrapper button.button {
+    width: auto;
+}
+
+@media (width <= 767px) {
+    main .form form fieldset.panel-wrapper.wizard {
+        padding: 24px 16px;
+    }
+
+    main .form form fieldset.wizard > ul.wizard-menu-items {
+        font-size: 0.85rem;
+        gap: 8px;
+    }
+
+    main .form form fieldset.wizard > ul.wizard-menu-items > li.wizard-menu-item::before {
+        width: 28px;
+        height: 28px;
+        margin-right: 6px;
+        font-size: 0.85rem;
+    }
+
+    main .form form fieldset.wizard > ul.wizard-menu-items > li.wizard-menu-item:not(:last-child)::after {
+        width: 16px;
+        margin-left: 8px;
+    }
+
+    main .form form fieldset.wizard > fieldset.panel-wrapper > .field-wrapper {
+        grid-column: span 12;
+    }
+
+    main .form form fieldset.wizard .wizard-button-wrapper button.button,
+    main .form form fieldset.wizard .submit-wrapper button.button {
+        width: 100%;
+        min-width: 0;
+        height: 48px;
+        font-size: 1rem;
+    }
+}

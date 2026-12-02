@@ -90,7 +90,8 @@
         "radio-group",
         "telephone-input",
         "text-input",
-        "wizard"
+        "wizard",
+        "card-selector"
       ]
     }
   ]

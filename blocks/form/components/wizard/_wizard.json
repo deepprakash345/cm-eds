@@ -41,6 +41,19 @@
           "...": "../../models/form-common/_basic-input-fields.json#/fields"
         },
         {
+          "component": "text",
+          "name": "nextButtonLabel",
+          "label": "Next button label",
+          "valueType": "string",
+          "description": "Label of the forward navigation button. Defaults to Next."
+        },
+        {
+          "component": "boolean",
+          "name": "hideBackButton",
+          "label": "Hide back button",
+          "valueType": "boolean"
+        },
+        {
           "...": "../../models/form-common/_help-container.json#/fields"
         }
       ]

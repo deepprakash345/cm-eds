@@ -595,7 +595,26 @@
     {
       "title": "Custom Form Components",
       "id": "custom-components",
-      "components": []
+      "components": [
+        {
+          "title": "Card Selector",
+          "id": "card-selector",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/fd/components/form/textinput/v1/textinput",
+                "template": {
+                  "jcr:title": "Card Selector",
+                  "fieldType": "text-input",
+                  "fd:viewType": "card-selector",
+                  "type": "object",
+                  "required": true
+                }
+              }
+            }
+          }
+        }
+      ]
     }
   ]
 }

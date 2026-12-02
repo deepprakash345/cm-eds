@@ -24,7 +24,7 @@ module.exports = {
     'xwalk/max-cells': ['error', {
       '*': 4, // default limit for all models
       form: 17,
-      wizard: 12,
+      wizard: 14,
       'form-button': 7,
       'checkbox-group': 20,
       checkbox: 19,
@@ -44,7 +44,8 @@ module.exports = {
       'text-input': 23,
       accordion: 14,
       modal: 11,
-      password: 20
+      password: 20,
+      'card-selector': 16,
     }],
     'xwalk/no-orphan-collapsible-fields': 'off', // Disable until enhancement is done for Forms properties
   },

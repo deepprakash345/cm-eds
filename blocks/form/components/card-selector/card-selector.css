@@ -1,0 +1,172 @@
+/* Card Selector component */
+main .form form .card-selector {
+    --card-selector-accent: #3f8f80;
+    --card-selector-border: #e5e7eb;
+    --card-selector-title: #111827;
+    --card-selector-text: #4b5563;
+
+    grid-column: span 12;
+}
+
+main .form form .card-selector .card-selector-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    border: 0;
+    opacity: 0;
+}
+
+main .form form .card-selector .card-selector-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 48px;
+    padding: 16px 32px;
+}
+
+main .form form .card-selector .card-selector-tile {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 28px;
+    background: #fff;
+    border: 1px solid var(--card-selector-border);
+    border-radius: 14px;
+    cursor: pointer;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+main .form form .card-selector .card-selector-tile:hover {
+    box-shadow: 0 2px 8px rgb(0 0 0 / 6%);
+}
+
+main .form form .card-selector .card-selector-tile:focus-visible {
+    outline: 2px solid var(--card-selector-accent);
+    outline-offset: 2px;
+}
+
+main .form form .card-selector .card-selector-tile.selected {
+    border-color: var(--card-selector-accent);
+    box-shadow: 0 0 0 1px var(--card-selector-accent);
+}
+
+main .form form .card-selector .card-selector-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+main .form form .card-selector .card-selector-title {
+    margin: 0 0 8px;
+    font-size: 1.375rem;
+    font-weight: 600;
+    color: var(--card-selector-title);
+}
+
+main .form form .card-selector .card-selector-desc {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--card-selector-text);
+}
+
+main .form form .card-selector .card-selector-indicator {
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border: 1.5px solid #9ca3af;
+    border-radius: 50%;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+main .form form .card-selector .card-selector-tile.selected .card-selector-indicator {
+    border: 2px solid var(--card-selector-accent);
+    background: radial-gradient(circle, var(--card-selector-accent) 0 45%, #fff 50%);
+}
+
+main .form form .card-selector .card-selector-image {
+    width: 100%;
+    max-width: 310px;
+    aspect-ratio: 310 / 197;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 15%);
+}
+
+main .form form .card-selector .card-selector-features {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+main .form form .card-selector .card-selector-features li {
+    position: relative;
+    padding-left: 32px;
+    font-size: 1.05rem;
+    color: #1f2937;
+}
+
+main .form form .card-selector .card-selector-features li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 18px;
+    height: 18px;
+    transform: translateY(-50%);
+    background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23374151' stroke-width='1.6'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='M3 10h18'/%3E%3C/svg%3E");
+}
+
+main .form form .card-selector .card-selector-status {
+    padding: 0 32px;
+    color: var(--card-selector-text);
+}
+
+main .form form .card-selector .card-selector-status.error {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    margin: 0 32px;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    background: #fef2f2;
+    color: #991b1b;
+}
+
+main .form form .card-selector .card-selector-status.error p {
+    margin: 0;
+}
+
+main .form form .card-selector .card-selector-retry {
+    padding: 8px 20px;
+    border: 0;
+    border-radius: 8px;
+    background: #244f4a;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+main .form form .card-selector .card-selector-status:empty {
+    display: none;
+}
+
+@media (width <= 767px) {
+    main .form form .card-selector .card-selector-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        padding: 16px 0;
+    }
+
+    main .form form .card-selector .card-selector-status.error {
+        margin: 0;
+    }
+}

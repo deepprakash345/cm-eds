@@ -144,7 +144,10 @@ export class WizardLayout {
     wrapper.append(button);
   }
 
-  applyLayout(panel) {
+  applyLayout(panel, fd = {}) {
+    const { nextButtonLabel, hideBackButton } = fd?.properties || {};
+    const showPrevBtn = this.includePrevBtn && hideBackButton !== true && hideBackButton !== 'true';
+    const nextLabel = (typeof nextButtonLabel === 'string' && nextButtonLabel.trim()) || 'Next';
     const children = panel.querySelectorAll(':scope > .panel-wrapper');
     if (children.length) {
       // create wizard menu
@@ -158,7 +161,7 @@ export class WizardLayout {
 
     const wrapper = document.createElement('div');
     wrapper.className = 'wizard-button-wrapper';
-    if (this.includePrevBtn && children.length) {
+    if (showPrevBtn && children.length) {
       this.addButton(wrapper, panel, {
         label: { value: 'Back' }, fieldType: 'button', name: 'back', id: 'wizard-button-prev',
       }, false);
@@ -166,7 +169,7 @@ export class WizardLayout {
 
     if (this.includeNextBtn && children.length) {
       this.addButton(wrapper, panel, {
-        label: { value: 'Next' }, fieldType: 'button', name: 'next', id: 'wizard-button-next',
+        label: { value: nextLabel }, fieldType: 'button', name: 'next', id: 'wizard-button-next',
       });
     }
 
@@ -180,8 +183,8 @@ export class WizardLayout {
 
 const layout = new WizardLayout();
 
-export default function wizardLayout(panel) {
-  layout.applyLayout(panel);
+export default function wizardLayout(panel, fd) {
+  layout.applyLayout(panel, fd);
   return panel;
 }
 
