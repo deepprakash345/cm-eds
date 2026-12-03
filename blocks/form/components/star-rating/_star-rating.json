@@ -1,0 +1,65 @@
+{
+    "definitions": [
+        {
+            "title": "Star Rating",
+            "id": "star-rating",
+            "plugins": {
+                "xwalk": {
+                    "page": {
+                        "resourceType": "core/fd/components/form/numberinput/v1/numberinput",
+                        "template": {
+                            "jcr:title": "Star Rating",
+                            "fieldType": "number-input",
+                            "fd:viewType": "star-rating"
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "models": [
+        {
+            "id": "star-rating",
+            "fields": [
+                {
+                    "component": "tab",
+                    "label": "Basic",
+                    "name": "basic"
+                },
+                {
+                    "...": "../../models/form-common/_basic-input-placeholder-fields.json#/fields"
+                },
+                {
+                    "component": "number",
+                    "name": "default",
+                    "label": "Default Value",
+                    "valueType": "number",
+                    "description": "Initial rating shown when the form loads. Decimals in steps of 0.5 are supported (for example 4.5)."
+                },
+                {
+                    "component": "number",
+                    "name": "maxStars",
+                    "label": "Maximum number of stars",
+                    "valueType": "number",
+                    "value": 5,
+                    "description": "How many stars are displayed. Defaults to 5.",
+                    "validation": {
+                        "numberMin": 1,
+                        "numberMax": 10
+                    }
+                },
+                {
+                    "component": "tab",
+                    "label": "Validation",
+                    "name": "validation"
+                },
+                {
+                    "...": "../../models/form-common/_number-validation-fields.json#/fields"
+                },
+                {
+                    "...": "../../models/form-common/_help-container.json#/fields"
+                }
+            ]
+        }
+    ]
+}
