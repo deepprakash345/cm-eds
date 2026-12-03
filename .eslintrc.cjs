@@ -44,7 +44,8 @@ module.exports = {
       'text-input': 23,
       accordion: 14,
       modal: 11,
-      password: 20
+      password: 20,
+      'star-rating': 22
     }],
     'xwalk/no-orphan-collapsible-fields': 'off', // Disable until enhancement is done for Forms properties
   },
