@@ -1,0 +1,111 @@
+{
+    "definitions": [
+        {
+            "title": "Star Rating",
+            "id": "star-rating",
+            "plugins": {
+                "xwalk": {
+                    "page": {
+                        "resourceType": "core/fd/components/form/numberinput/v1/numberinput",
+                        "template": {
+                            "jcr:title": "How would you rate our service?",
+                            "fieldType": "number-input",
+                            "fd:viewType": "star-rating",
+                            "type": "number",
+                            "enabled": true,
+                            "minimum": 0,
+                            "maximum": 5,
+                            "step": 0.5,
+                            "properties": {
+                                "maxStars": 5,
+                                "allowHalf": true,
+                                "showCaption": true
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "models": [
+        {
+            "id": "star-rating",
+            "fields": [
+                {
+                    "component": "tab",
+                    "label": "Basic",
+                    "name": "basic"
+                },
+                {
+                    "...": "../../models/form-common/_basic-input-placeholder-fields.json#/fields"
+                },
+                {
+                    "component": "number",
+                    "name": "default",
+                    "label": "Default Value",
+                    "valueType": "number"
+                },
+                {
+                    "component": "number",
+                    "name": "maxStars",
+                    "label": "Number of stars",
+                    "valueType": "number",
+                    "value": 5,
+                    "description": "How many stars the widget displays (defaults to 5).",
+                    "validation": {
+                        "numberMin": 1,
+                        "numberMax": 10
+                    }
+                },
+                {
+                    "component": "boolean",
+                    "name": "allowHalf",
+                    "label": "Allow half stars",
+                    "valueType": "boolean",
+                    "value": true,
+                    "description": "Allow ratings in 0.5 increments."
+                },
+                {
+                    "component": "boolean",
+                    "name": "showCaption",
+                    "label": "Show rating caption",
+                    "valueType": "boolean",
+                    "value": true,
+                    "description": "Show the \"<value> out of <max>\" caption below the stars."
+                },
+                {
+                    "component": "tab",
+                    "label": "Validation",
+                    "name": "validation"
+                },
+                {
+                    "...": "../../models/form-common/_number-validation-fields.json#/fields"
+                },
+                {
+                    "component": "tab",
+                    "label": "Formats",
+                    "name": "formats"
+                },
+                {
+                    "component": "select",
+                    "label": "Display Format",
+                    "name": "displayFormat",
+                    "valueType": "string",
+                    "options": [
+                        {
+                            "name": "No Pattern",
+                            "value": ""
+                        },
+                        {
+                            "name": "1,234.210",
+                            "value": "#,###,##0.000"
+                        }
+                    ]
+                },
+                {
+                    "...": "../../models/form-common/_help-container.json#/fields"
+                }
+            ]
+        }
+    ]
+}

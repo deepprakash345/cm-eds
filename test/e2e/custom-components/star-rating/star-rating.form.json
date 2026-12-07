@@ -1,0 +1,40 @@
+{
+  "id": "star-rating-test-form",
+  "fieldType": "form",
+  "title": "star-rating validation",
+  "action": "/adobe/forms/af/submit/star-rating-test-form",
+  "properties": {},
+  "items": [
+    {
+      "id": "field-under-test",
+      "name": "fieldUnderTest",
+      "fieldType": "number-input",
+      ":type": "star-rating",
+      "visible": true,
+      "enabled": true,
+      "label": {
+        "value": "How would you rate our service?",
+        "visible": true
+      },
+      "properties": {
+        "visible": true,
+        "enabled": true,
+        "colspan": "12",
+        "maxStars": 5,
+        "allowHalf": true,
+        "showCaption": true,
+        "displayFormat": ""
+      },
+      "type": "number",
+      "default": 4.5
+    },
+    {
+      "id": "next-field",
+      "name": "nextField",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Next field"
+      }
+    }
+  ]
+}
