@@ -1,0 +1,109 @@
+{
+  "id": "gauravxdp",
+  "fieldType": "form",
+  "name": "gauravxdp",
+  "title": "gauravxdp",
+  "properties": {
+    "customFunctionsPath": "/blocks/form/functions.js"
+  },
+  "items": [
+    {
+      "id": "textfield1",
+      "name": "TextField1",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Text Field"
+      },
+      "visible": true,
+      "enabled": true,
+      "type": "string",
+      "value": "1234"
+    },
+    {
+      "id": "datefield1",
+      "name": "DateField1",
+      "fieldType": "date-input",
+      "label": {
+        "value": "Date Field"
+      },
+      "visible": true,
+      "enabled": true,
+      "type": "string",
+      "format": "date",
+      "rules": {
+        "value": "getDate21DaysAgo()"
+      }
+    },
+    {
+      "id": "principal",
+      "name": "Principal",
+      "fieldType": "number-input",
+      "label": {
+        "value": "Numeric Field - Principal"
+      },
+      "visible": true,
+      "enabled": true,
+      "type": "number",
+      "value": 9999
+    },
+    {
+      "id": "interest",
+      "name": "Interest",
+      "fieldType": "number-input",
+      "label": {
+        "value": "Numeric Field - Interest"
+      },
+      "visible": true,
+      "enabled": true,
+      "type": "number",
+      "value": 55555
+    },
+    {
+      "id": "total",
+      "name": "Total",
+      "fieldType": "number-input",
+      "label": {
+        "value": "Total"
+      },
+      "visible": true,
+      "enabled": true,
+      "type": "number",
+      "readOnly": true,
+      "rules": {
+        "value": "$form.Principal.$value + $form.Interest.$value"
+      }
+    },
+    {
+      "id": "text1",
+      "name": "Text1",
+      "fieldType": "plain-text",
+      "label": {
+        "value": ""
+      },
+      "visible": true,
+      "enabled": true,
+      "value": "<p>hello hide this for value 1234</p>",
+      "richText": true,
+      "rules": {
+        "visible": "$form.TextField1.$value != '12345'"
+      }
+    },
+    {
+      "id": "submit",
+      "name": "submit",
+      "fieldType": "button",
+      "label": {
+        "value": "Submit"
+      },
+      "visible": true,
+      "enabled": true,
+      "properties": {
+        "variant": "primary",
+        "type": "submit"
+      },
+      "events": {
+        "click": "submitForm()"
+      }
+    }
+  ]
+}

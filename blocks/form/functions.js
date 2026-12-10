@@ -42,5 +42,21 @@ function days(endDate, startDate) {
   return Math.floor(diffInMs / (1000 * 60 * 60 * 24));
 }
 
+/**
+ * Returns the date 21 days before today in YYYY-MM-DD format
+ * (migrated from the gauravxdp XDP DateField1 script).
+ * @name getDate21DaysAgo Date 21 days ago
+ * @return {string}
+ */
+function getDate21DaysAgo() {
+  const date = new Date();
+  date.setDate(date.getDate() - 21);
+  const month = `0${date.getMonth() + 1}`.slice(-2);
+  const day = `0${date.getDate()}`.slice(-2);
+  return `${date.getFullYear()}-${month}-${day}`;
+}
+
 // eslint-disable-next-line import/prefer-default-export
-export { getFullName, days, submitFormArrayToString };
+export {
+  getFullName, days, submitFormArrayToString, getDate21DaysAgo,
+};
