@@ -1,0 +1,230 @@
+{
+  "name": "carmax-md-customer-letter",
+  "adaptiveform": "0.10.0",
+  "metadata": {
+    "grammar": "json-formula-1.0.0",
+    "version": "1.0.0"
+  },
+  "properties": {},
+  "items": [
+    {
+      "id": "carmaxLogo",
+      "name": "carmaxLogo",
+      "fieldType": "image",
+      "value": "/forms/carmax-md/carmax-logo.png",
+      "altText": "CarMax",
+      "properties": {}
+    },
+    {
+      "id": "title",
+      "name": "title",
+      "fieldType": "plain-text",
+      "value": "MARYLAND CUSTOMERS",
+      "richText": false,
+      "properties": {}
+    },
+    {
+      "id": "order",
+      "name": "order",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Order #"
+      },
+      "properties": {}
+    },
+    {
+      "id": "dms",
+      "name": "dms",
+      "fieldType": "text-input",
+      "label": {
+        "value": "DMS Tracking #"
+      },
+      "properties": {}
+    },
+    {
+      "id": "reprint",
+      "name": "reprint",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Reprint #"
+      },
+      "properties": {}
+    },
+    {
+      "id": "timeStamp",
+      "name": "timeStamp",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Time stamp"
+      },
+      "properties": {}
+    },
+    {
+      "id": "barcodeValue",
+      "name": "barcodeValue",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Barcode value (3 of 9)"
+      },
+      "properties": {},
+      "value": "1234567890",
+      "description": "The XDP rendered this as a Code 3 of 9 barcode. EDS has no barcode field, so the value is kept as text."
+    },
+    {
+      "id": "misId",
+      "name": "misId",
+      "fieldType": "plain-text",
+      "value": "MIS ID: 10018",
+      "richText": false,
+      "properties": {}
+    },
+    {
+      "id": "busOps",
+      "name": "busOps",
+      "fieldType": "plain-text",
+      "value": "Bus Ops - JC",
+      "richText": false,
+      "properties": {}
+    },
+    {
+      "id": "revDate",
+      "name": "revDate",
+      "fieldType": "plain-text",
+      "value": "Rev. Date 05/08",
+      "richText": false,
+      "properties": {}
+    },
+    {
+      "id": "pff206",
+      "name": "pff206",
+      "fieldType": "plain-text",
+      "value": "PFF026",
+      "richText": false,
+      "properties": {}
+    },
+    {
+      "id": "attn",
+      "name": "attn",
+      "fieldType": "plain-text",
+      "value": "ATTN: MD State Inspection",
+      "richText": false,
+      "properties": {}
+    },
+    {
+      "id": "t1",
+      "name": "t1",
+      "fieldType": "plain-text",
+      "value": "Dear Maryland Resident: Thank you for shopping at CarMax. As part of our providing excellent customer service, we will process your title and registration paperwork for you. There are some important details about this process that you need to know: In order for CarMax to title this vehicle in Maryland, you must submit the vehicle for a Maryland State Inspection (MSI). CarMax must receive your Maryland State Inspection Certificate within ten (10) days from the date of purchase. The original must be mailed to:",
+      "richText": false,
+      "properties": {}
+    },
+    {
+      "id": "storeName",
+      "name": "storeName",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Store name"
+      },
+      "properties": {}
+    },
+    {
+      "id": "storeAddress",
+      "name": "storeAddress",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Store address"
+      },
+      "properties": {}
+    },
+    {
+      "id": "storeCityStateZip",
+      "name": "storeCityStateZip",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Store city, state, zip"
+      },
+      "properties": {}
+    },
+    {
+      "id": "tf1",
+      "name": "tf1",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Additional store line"
+      },
+      "properties": {}
+    },
+    {
+      "id": "t2",
+      "name": "t2",
+      "fieldType": "plain-text",
+      "value": "CarMax will need a copy of the owner and co-owner\u2019s driver\u2019s licenses, if you are transferring your existing MD license plates to this vehicle. Very Important: If we have not received the Maryland State Inspection Certificate within ten (10) days, we will process as a \u201cTitle only\u201d and it will be your responsibility to register your vehicle. If Carmax has received the copies of all driver\u2019s licenses, the registration card (if applicable), and the MSI for used vehicles within 10 days, we will submit your documentation to the MVA. Once the documentation is processed, the MVA will send your permanent license plates and registration card to CarMax. CarMax will notify you when they arrive. At that time, you may make arrangements to have your plates sent to you, or you may pick them up at your convenience.",
+      "richText": false,
+      "properties": {}
+    },
+    {
+      "id": "PhoneNum",
+      "name": "PhoneNum",
+      "fieldType": "tel",
+      "label": {
+        "value": "If you have any questions, please contact our Business Office at"
+      },
+      "properties": {},
+      "placeholder": "(999) 999-9999",
+      "pattern": "^\\(\\d{3}\\) \\d{3}-\\d{4}$",
+      "constraintMessages": {
+        "pattern": "Enter the phone number as (999) 999-9999."
+      }
+    },
+    {
+      "id": "extension",
+      "name": "extension",
+      "fieldType": "plain-text",
+      "value": "ext. 6090.",
+      "richText": false,
+      "properties": {}
+    },
+    {
+      "id": "thankyou",
+      "name": "thankyou",
+      "fieldType": "plain-text",
+      "value": "Thank you for your CarMax purchase.",
+      "richText": false,
+      "properties": {}
+    },
+    {
+      "id": "buyerSignerPosition",
+      "name": "buyerSignerPosition",
+      "fieldType": "number-input",
+      "label": {
+        "value": "Buyer signer position"
+      },
+      "properties": {},
+      "value": 0,
+      "description": "Signer position from the order. A value above 0 shows the customer signature field."
+    },
+    {
+      "id": "signatureImage",
+      "name": "signatureImage",
+      "fieldType": "image",
+      "value": "/forms/carmax-md/signature-tag.jpg",
+      "altText": "Signature tag",
+      "properties": {}
+    },
+    {
+      "id": "buyerSignature",
+      "name": "buyerSignature",
+      "fieldType": "text-input",
+      "label": {
+        "value": "Customer Signature"
+      },
+      "properties": {},
+      "visible": false,
+      "readOnly": true,
+      "rules": {
+        "visible": "buyerSignerPosition > 0 && buyerSignerPosition != null && buyerSignerPosition != ''",
+        "value": "if(buyerSignerPosition > 0, '{{#BUY=BUY_es_:signer' & string(buyerSignerPosition) & ':signature:inline_link_from_text}}', '')"
+      }
+    }
+  ]
+}
