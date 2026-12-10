@@ -1,0 +1,265 @@
+{
+  "id": "maryland-customers",
+  "fieldType": "form",
+  "adaptiveform": "0.14.0",
+  "appliedCssClassNames": "maryland-customers",
+  "title": "Maryland Customers",
+  "action": "/submit/maryland-customers",
+  "properties": {
+    "source": "xdp:MediumXDP.xdp"
+  },
+  "items": [
+    {
+      "id": "carmaxLogo",
+      "name": "carmaxLogo",
+      "fieldType": "plain-text",
+      "richText": true,
+      "value": "<img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABLAAAADwCAMAAAAn6G2CAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoV2luZG93cykiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MTZDMUQ2NDM4RTk2MTFFODkwQkVFREVCQzI3Rjc0RjQiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MTZDMUQ2NDQ4RTk2MTFFODkwQkVFREVCQzI3Rjc0RjQiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDoxNkMxRDY0MThFOTYxMUU4OTBCRUVERUJDMjdGNzRGNCIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDoxNkMxRDY0MjhFOTYxMUU4OTBCRUVERUJDMjdGNzRGNCIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PjTokMcAAAGAUExURcXR3fn7/HaSrnyXsYmhudnh6dXe5rHB0fz9/sLO28vW4JKovvL1+CZSfV1+ng0+bklukqO2yJmuwuLo7kFojrvJ1wM2aObr8N/m7Iaet/b4+tLb5BFBcfDz9r7L2FN2mHKOq01xlWaFpDlhiezw9DZeh2CAoLjH1SFOeitWgGqIpsjT3vT3+W6LqKa4yi1Xgf/970ZrkJywxJWrwM3X4evv8wY4av/62hpIdhlHdeHn7bfG1K+/z//1uVZ4mqG0x4+mvFBzlihTfh1LeIGbtKm7zP/xpf/zrD5ljDFbhP/2wwk7bBZFdFl7nGiHpf//+v/xo//wm62+zp6yxf/wmtDa4wE0Z6i6y/j6+//ukv/obP/ZDP/4zv/mW//lU//cGv/fMPv8/Qc5aws8bejt8u7y9YOctRNDcu/z9tzj6jxjitPc5bTD0mSDoj1ki2ODounu8qu8zay9zmKCoWWEoy9Zg93k6zNchYujup+zxn+Zs42ku7XE0//XAAAzZv///+6HrScAAACAdFJOU/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////8AOAVLZwAAJQpJREFUeNrsnftbGkvSxwEVUFFQEbwQ7xiMqIsiJ17WKJpdPWh29+QVed9334soGs39GGM0Z2f+9RUVFJgZZrq6Z7qZ+v509tknZQ3d/enu6upqhwzVYtvX9RPXzMe9jcT5TvQ8GNhY65w56V51tLyTUQ2q8PMfk8Fo+qU/FIldbo92jlwPOkEGJ4baxxLRqU1/KHO6mY6uuRY+hK36OK8z7ns2cIitzKMcgE7r+fEiMHUkqSsS7dyaTfrwV24sWLUnIgqNnb/6uHBGZLBwPbqk1H02h3/sm/FBBffQwbrrYjgxPhc7zaSyD38+mzqK7G7Gps5HJ0dOFg6eJwvY9qICKze9vrYp6VRo7uO824s/dUPorDma1Wjr6LrRdVF4IRHSMBhzTbP7mOXe7pGNqYzejiz55zZm1j2DOVu1eFx0YHlbR6Ipyaj8iR8tONxF1/NE/ekpOD+g32DbWqiuxal5BoRomR0J+iUypXY+L0wP2KC592/OYykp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\" alt=\"CarMax\" width=\"600\">",
+      "visible": true
+    },
+    {
+      "id": "title",
+      "name": "title",
+      "fieldType": "plain-text",
+      "richText": true,
+      "value": "<h2>MARYLAND CUSTOMERS</h2>",
+      "visible": true
+    },
+    {
+      "id": "orderInfo",
+      "name": "orderInfo",
+      "fieldType": "panel",
+      "label": {
+        "value": "Order information",
+        "visible": false
+      },
+      "items": [
+        {
+          "id": "orderNumber",
+          "name": "orderNumber",
+          "fieldType": "text-input",
+          "label": {
+            "value": "Order #:",
+            "visible": true
+          },
+          "type": "string",
+          "visible": true,
+          "readOnly": true
+        },
+        {
+          "id": "dmsDetailID",
+          "name": "dmsDetailID",
+          "fieldType": "text-input",
+          "label": {
+            "value": "DMS Tracking #:",
+            "visible": true
+          },
+          "type": "string",
+          "visible": true,
+          "readOnly": true
+        },
+        {
+          "id": "reprintNumber",
+          "name": "reprintNumber",
+          "fieldType": "text-input",
+          "label": {
+            "value": "Reprint #:",
+            "visible": true
+          },
+          "type": "string",
+          "visible": true,
+          "readOnly": true
+        },
+        {
+          "id": "printRequestDateTime",
+          "name": "printRequestDateTime",
+          "fieldType": "text-input",
+          "label": {
+            "value": "Print date/time",
+            "visible": true
+          },
+          "type": "string",
+          "visible": true,
+          "readOnly": true
+        },
+        {
+          "id": "barcodeValue",
+          "name": "barcodeValue",
+          "fieldType": "text-input",
+          "label": {
+            "value": "Barcode value",
+            "visible": true
+          },
+          "type": "string",
+          "visible": true,
+          "readOnly": true
+        }
+      ]
+    },
+    {
+      "id": "t1",
+      "name": "t1",
+      "fieldType": "plain-text",
+      "richText": true,
+      "value": "<p>Dear Maryland Resident: Thank you for shopping at CarMax. As part of our providing excellent customer service, we will process your title and registration paperwork for you. There are some important details about this process that you need to know: In order for CarMax to title this vehicle in Maryland, you must submit the vehicle for a Maryland State Inspection (MSI). CarMax must receive your Maryland State Inspection Certificate within ten (10) days from the date of purchase. The original must be mailed to:</p>",
+      "visible": true
+    },
+    {
+      "id": "attn",
+      "name": "attn",
+      "fieldType": "plain-text",
+      "richText": true,
+      "value": "<p><strong>ATTN: MD State Inspection</strong></p>",
+      "visible": true
+    },
+    {
+      "id": "storeInfo",
+      "name": "storeInfo",
+      "fieldType": "panel",
+      "label": {
+        "value": "Store address",
+        "visible": false
+      },
+      "items": [
+        {
+          "id": "storeName",
+          "name": "storeName",
+          "fieldType": "text-input",
+          "label": {
+            "value": "Store name",
+            "visible": true
+          },
+          "type": "string",
+          "visible": true,
+          "readOnly": true
+        },
+        {
+          "id": "storeAddress",
+          "name": "storeAddress",
+          "fieldType": "text-input",
+          "label": {
+            "value": "Address",
+            "visible": true
+          },
+          "type": "string",
+          "visible": true,
+          "readOnly": true
+        },
+        {
+          "id": "storeCityStateZip",
+          "name": "storeCityStateZip",
+          "fieldType": "text-input",
+          "label": {
+            "value": "City, State, Zip",
+            "visible": true
+          },
+          "type": "string",
+          "visible": true,
+          "readOnly": true
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "name": "t2",
+      "fieldType": "plain-text",
+      "richText": true,
+      "value": "<p>CarMax will need a copy of the owner and co-owner\u2019s driver\u2019s licenses, if you are transferring your existing MD license plates to this vehicle. Very Important: If we have not received the Maryland State Inspection Certificate within ten (10) days, we will process as a \u201cTitle only\u201d and it will be your responsibility to register your vehicle. If Carmax has received the copies of all driver\u2019s licenses, the registration card (if applicable), and the MSI for used vehicles within 10 days, we will submit your documentation to the MVA. Once the documentation is processed, the MVA will send your permanent license plates and registration card to CarMax. CarMax will notify you when they arrive. At that time, you may make arrangements to have your plates sent to you, or you may pick them up at your convenience.</p>",
+      "visible": true
+    },
+    {
+      "id": "storePhone",
+      "name": "storePhone",
+      "fieldType": "tel",
+      "label": {
+        "value": "If you have any questions, please contact our Business Office at",
+        "visible": true
+      },
+      "type": "string",
+      "visible": true,
+      "readOnly": true,
+      "pattern": "^\\(\\d{3}\\) \\d{3}-\\d{4}$",
+      "validationMessage": "Enter the phone number as (999) 999-9999",
+      "format": "(###) ###-####"
+    },
+    {
+      "id": "extension",
+      "name": "extension",
+      "fieldType": "plain-text",
+      "richText": true,
+      "value": "<p>ext. 6090.</p>",
+      "visible": true
+    },
+    {
+      "id": "thankyou",
+      "name": "thankyou",
+      "fieldType": "plain-text",
+      "richText": true,
+      "value": "<p>Thank you for your CarMax purchase.</p>",
+      "visible": true
+    },
+    {
+      "id": "buyerSignerPosition",
+      "name": "buyerSignerPosition",
+      "fieldType": "number-input",
+      "label": {
+        "value": "Buyer signer position",
+        "visible": true
+      },
+      "type": "number",
+      "visible": false
+    },
+    {
+      "id": "buyerSignatureSf",
+      "name": "buyerSignatureSf",
+      "fieldType": "panel",
+      "label": {
+        "value": "Customer Signature",
+        "visible": true
+      },
+      "rules": {
+        "visible": "buyerSignerPosition > 0"
+      },
+      "items": [
+        {
+          "id": "buyerSignature",
+          "name": "buyerSignature",
+          "fieldType": "text-input",
+          "label": {
+            "value": "Customer Signature",
+            "visible": true
+          },
+          "type": "string",
+          "visible": true,
+          "placeholder": "Sign here"
+        },
+        {
+          "id": "signatureDefinitionsText",
+          "name": "signatureDefinitionsText",
+          "fieldType": "text-input",
+          "label": {
+            "value": "Signature definition",
+            "visible": true
+          },
+          "type": "string",
+          "visible": false,
+          "rules": {
+            "value": "if(buyerSignerPosition > 0, concat('{{#BUY=BUY_es_:signer', buyerSignerPosition, ':signature:inline_link_from_text}}'), '')"
+          }
+        }
+      ]
+    },
+    {
+      "id": "submit",
+      "name": "submit",
+      "fieldType": "button",
+      "buttonType": "submit",
+      "label": {
+        "value": "Submit"
+      },
+      "events": {
+        "click": "submitForm()"
+      }
+    }
+  ]
+}
