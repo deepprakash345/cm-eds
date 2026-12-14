@@ -1,0 +1,60 @@
+{
+    "definitions": [
+        {
+            "title": "Star Rating",
+            "id": "star-rating",
+            "plugins": {
+                "xwalk": {
+                    "page": {
+                        "resourceType": "core/fd/components/form/numberinput/v1/numberinput",
+                        "template": {
+                            "jcr:title": "How would you rate our service?",
+                            "fieldType": "number-input",
+                            "fd:viewType": "star-rating"
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "models": [
+        {
+            "id": "star-rating",
+            "fields": [
+                {
+                    "component": "tab",
+                    "label": "Basic",
+                    "name": "basic"
+                },
+                {
+                    "...": "../../models/form-common/_basic-input-placeholder-fields.json#/fields"
+                },
+                {
+                    "component": "number",
+                    "name": "maxStars",
+                    "label": "Maximum stars",
+                    "valueType": "number",
+                    "description": "Number of stars shown in the rating control. Defaults to 5."
+                },
+                {
+                    "component": "number",
+                    "name": "default",
+                    "label": "Default Value",
+                    "valueType": "number",
+                    "description": "Optional initial rating (1 to the maximum number of stars; halves allowed for display)."
+                },
+                {
+                    "component": "tab",
+                    "label": "Validation",
+                    "name": "validation"
+                },
+                {
+                    "...": "../../models/form-common/_number-validation-fields.json#/fields"
+                },
+                {
+                    "...": "../../models/form-common/_help-container.json#/fields"
+                }
+            ]
+        }
+    ]
+}
